@@ -1,0 +1,71 @@
+{
+  "format": "stage-bookmarks-compat-list",
+  "schemaVersion": 1,
+  "serial": 9,
+  "entries": [
+    {
+      "codexVersion": "26.1120.41243",
+      "arch": "arm64",
+      "adapterHash": "17bb6285c92803e3592caee6768a0f095f5afb1d05ebe672020cb50e3c669811",
+      "releaseRecordSHA256": "6c29f02e04b419e258cdffac7b66afda04fb1e684849e75c21147090409a8a25",
+      "verifiedAt": "2026-12-15T14:08:26.372Z"
+    },
+    {
+      "codexVersion": "26.1120.50957",
+      "arch": "arm64",
+      "adapterHash": "17bb6285c92803e3592caee6768a0f095f5afb1d05ebe672020cb50e3c669811",
+      "releaseRecordSHA256": "9f50084bbe06f9960cd0829afc548ca3dbfb7eefd8b522d5afa062d726284488",
+      "verifiedAt": "2026-12-15T14:08:26.531Z"
+    },
+    {
+      "codexVersion": "26.1201.41126",
+      "arch": "arm64",
+      "adapterHash": "17bb6285c92803e3592caee6768a0f095f5afb1d05ebe672020cb50e3c669811",
+      "releaseRecordSHA256": "f4de60b2230194e7930c25aaae088a6ef1b5fad08b34a73f190b0a9575f4046d",
+      "verifiedAt": "2026-12-15T14:08:26.680Z"
+    },
+    {
+      "codexVersion": "26.1204.51411",
+      "arch": "arm64",
+      "adapterHash": "17bb6285c92803e3592caee6768a0f095f5afb1d05ebe672020cb50e3c669811",
+      "releaseRecordSHA256": "9680023b0d5f161e91e902c4ce2d68878fd818911a70a0c94af74fef3eca4aee",
+      "verifiedAt": "2026-12-15T14:08:26.828Z"
+    },
+    {
+      "codexVersion": "26.1209.22210",
+      "arch": "arm64",
+      "adapterHash": "17bb6285c92803e3592caee6768a0f095f5afb1d05ebe672020cb50e3c669811",
+      "releaseRecordSHA256": "612c13afaffc4bb7204ad9e97f48df718e0363fb1c93359485dde2166b52ad17",
+      "verifiedAt": "2026-12-15T14:08:26.979Z"
+    },
+    {
+      "codexVersion": "26.1209.32027",
+      "arch": "arm64",
+      "adapterHash": "17bb6285c92803e3592caee6768a0f095f5afb1d05ebe672020cb50e3c669811",
+      "releaseRecordSHA256": "364973b34e9ce851e63c801556c99ec25b5fea5b142d74e66e17789403aaa2a6",
+      "verifiedAt": "2026-12-15T14:08:27.120Z"
+    },
+    {
+      "codexVersion": "26.1209.41427",
+      "arch": "arm64",
+      "adapterHash": "17bb6285c92803e3592caee6768a0f095f5afb1d05ebe672020cb50e3c669811",
+      "releaseRecordSHA256": "035fd3bbdd0246ea49d8efdd9dfbbf87d62793651e7f2af83f43d896508a9baa",
+      "verifiedAt": "2026-12-15T14:08:27.265Z"
+    },
+    {
+      "codexVersion": "26.1212.21740",
+      "arch": "arm64",
+      "adapterHash": "17bb6285c92803e3592caee6768a0f095f5afb1d05ebe672020cb50e3c669811",
+      "releaseRecordSHA256": "fef0b92ffea0473a24cab5b24bf9f00e0c59fc3c58fc2141a935e7a91a86d406",
+      "verifiedAt": "2026-12-15T14:08:27.410Z"
+    },
+    {
+      "codexVersion": "26.1212.32238",
+      "arch": "arm64",
+      "adapterHash": "17bb6285c92803e3592caee6768a0f095f5afb1d05ebe672020cb50e3c669811",
+      "releaseRecordSHA256": "9a2846da155f4499ae7eff873c12007c2512f9e0e36e21ad4475a4c219c43966",
+      "verifiedAt": "2026-12-15T14:08:27.572Z"
+    }
+  ],
+  "revoked": []
+}
