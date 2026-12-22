@@ -1,7 +1,7 @@
 {
   "format": "stage-bookmarks-compat-list",
   "schemaVersion": 1,
-  "serial": 9,
+  "serial": 10,
   "entries": [
     {
       "codexVersion": "26.1120.41243",
@@ -65,6 +65,13 @@
       "adapterHash": "17bb6285c92803e3592caee6768a0f095f5afb1d05ebe672020cb50e3c669811",
       "releaseRecordSHA256": "9a2846da155f4499ae7eff873c12007c2512f9e0e36e21ad4475a4c219c43966",
       "verifiedAt": "2026-12-15T14:08:27.572Z"
+    },
+    {
+      "codexVersion": "26.1212.42035",
+      "arch": "arm64",
+      "adapterHash": "17bb6285c92803e3592caee6768a0f095f5afb1d05ebe672020cb50e3c669811",
+      "releaseRecordSHA256": "aabf90cdff90758573f5a15b446332ac6f84a58e80583667eb7d9cd1af281f52",
+      "verifiedAt": "2026-12-16T10:14:26.054Z"
     }
   ],
   "revoked": []
